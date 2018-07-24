@@ -1,5 +1,5 @@
 Testing
-
+```
 `<VirtualHost *:80>`
      `RewriteEngine on`
      `RewriteOptions Inherit`
@@ -37,4 +37,4 @@ Testing
      `LogLevel warn`
      `CustomLog ${APACHE_LOG_DIR}/janeway.log vhost_combined env=!loopback`
 `</VirtualHost>`
-
+```
